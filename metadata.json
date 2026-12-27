@@ -1,0 +1,6 @@
+{
+  "name": "Juz Quiz",
+  "description": "Select Holy Quran Juz sections and generate authentic memorization and comprehension tests with Uthmani Arabic verses and English translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
